@@ -131,4 +131,4 @@ Suggestions and improvements are welcome. Feel free to open an issue or submit a
 
 ## License
 
-This project is open source and available for learning purposes. Add a `LICENSE` file (for example MIT) to make the terms explicit.
+This project is open source and available for learning purposes.
